@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&center=true&vCenter=true&width=600&lines=Currently+learning+Python+Libraries+%F0%9F%90%8D;Exploring+Data+Science+%F0%9F%93%8A;Building+my+programming+foundations+%F0%9F%92%BB;One+project+at+a+time+%E2%9C%A8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&center=true&vCenter=true&width=600&lines=Currently+learning+SQL+%F0%9F%90%8D;Exploring+Data+Science+%F0%9F%93%8A;Building+my+programming+foundations+%F0%9F%92%BB;One+project+at+a+time+%E2%9C%A8" alt="Typing SVG" />
 </p>
 
 - 💻 Building my foundation in programming and computer applications
